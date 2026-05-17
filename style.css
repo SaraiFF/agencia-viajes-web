@@ -1,0 +1,192 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #0d1b2a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+/* LOGO */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* MENÚ */
+.menu a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #00d4ff;
+}
+
+/* CARRITO */
+.cart {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: #00b4d8;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.badge {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    position: absolute;
+    top: -8px;
+    right: -8px;
+}
+
+/* CONTENIDO */
+.container {
+    padding: 30px;
+    text-align: center;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 300px));
+    justify-content: center;
+    gap: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeIn 0.6s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* TEXTO */
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card-sub {
+    color: gray;
+    margin: 8px 0;
+}
+
+.price {
+    font-size: 16px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* BOTÓN */
+.btn {
+    display: inline-block;
+    background: #0077b6;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #023e8a;
+}
+
+/* FORMULARIOS */
+.form-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: left;
+    animation: fadeIn 0.6s ease;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    background: #0077b6;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* BOTÓN VOLVER */
+.btn-volver {
+    display: block;
+    text-align: center;
+    background: #6c757d;
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-volver:hover {
+    background: #495057;
+}
+
+/* ANIMACIÓN TARJETAS */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* AVIÓN */
+.avion {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    font-size: 30px;
+    animation: volar 12s linear infinite;
+    opacity: 0.5;
+}
+
+@keyframes volar {
+    0%   { transform: rotate(0deg) translateX(200px) rotate(0deg); }
+    100% { transform: rotate(360deg) translateX(200px) rotate(-360deg); }
+}
