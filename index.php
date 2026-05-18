@@ -35,6 +35,7 @@ $vuelos = $conn->query("SELECT * FROM VUELO")->fetchAll(PDO::FETCH_ASSOC);
 <div class="container">
 
 <h2>Encuentra tu próximo destino</h2>
+<input type="text" placeholder="Buscar vuelos..." style="padding:10px;width:60%;margin:10px;">
 
 <div class="grid">
 
